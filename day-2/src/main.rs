@@ -10,4 +10,5 @@ fn main() {
   let age = 2026 - year;
 
   println!("You are about {} years old.", age);
+  println!("(Year is fixed at 2026.)");
 }

@@ -5,3 +5,4 @@ The daily record of learning Rust. The sequel to [Captain's Log py](https://gith
 ## Log
 
 - **Day 1:** Greeter. Asks for your name and greets you, the same as Python Day 1, now in Rust. 11-28-2026
+- **Day 2:** Age calculator. Turns your birth year into your age using parse(). Year is fixed at 2026 unless changed in the code. 11-29-2026
